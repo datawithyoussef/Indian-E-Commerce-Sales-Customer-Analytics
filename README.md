@@ -2,6 +2,8 @@
 
 An end-to-end analysis of **250,000 orders**, **40,000 customers** and **2,000 products** across India (June 2024 – June 2026): data auditing and cleaning in **SQL Server (T-SQL)**, followed by a 3-page **Power BI** dashboard.
 
+📄 **[Read the full project report (PDF)](Ecommerce_Project_Report.pdf)**
+
 ## Objectives
 - Audit data integrity across the `sales`, `customers` and `products` tables.
 - Analyze sales performance, order status and monthly trends.
@@ -70,6 +72,7 @@ Rating vs. units sold, top 10 brands by units sold, and a low-stock alert per SK
 │   └── products.png
 ├── data_cleaning.sql
 ├── EcommerceDB.pbix
+├── Ecommerce_Project_Report.pdf
 └── README.md
 ```
 
